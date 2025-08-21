@@ -1,4 +1,0 @@
-{"timestamp":"2025-08-21T17:53:15.966700","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
-{"timestamp":"2025-08-21T17:53:15.967265","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}
-{"timestamp":"2025-08-21T17:53:15.967798","level":"error","event":"DAG not found during start up","dag_id":"etl_ads","bundle":"BundleInfo(name='dags-folder', version=None)","path":"pipeline_dag.py","logger":"task"}
-{"timestamp":"2025-08-21T17:53:15.984292Z","level":"warning","event":"Process exited abnormally","exit_code":1,"logger":"task"}

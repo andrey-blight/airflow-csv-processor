@@ -1,2 +1,25 @@
-/.venv
-/.vscode
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtualenv
+.venv/
+env/
+venv/
+.vscode
+
+# Logs
+logs/
+*.log
+
+# Airflow
+airflow.db
+*.pid
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
