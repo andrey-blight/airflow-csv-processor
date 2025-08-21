@@ -1,0 +1,14 @@
+{"timestamp":"2025-08-21T18:02:44.688959","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-21T18:02:44.690421","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_ads.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-21T18:02:44.754303Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.754662Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.754888Z","level":"info","event":"Current task name:validate_data","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.755299Z","level":"info","event":"Dag name:etl_ads","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.799438Z","level":"info","event":"1755799359","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.799704Z","level":"info","event":"<class 'int'>","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.818735Z","level":"info","event":"Validation finished. Report saved to /opt/airflow/dags/data/validation_errors/1755799359.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.818940","level":"info","event":"Done. Returned value was: /opt/airflow/dags/data/validation_errors/1755799359.csv","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-08-21T18:02:44.819376","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('0198cdcc-1393-7ad8-85b5-4c919a63d1c1'), task_id='validate_data', dag_id='etl_ads', run_id='manual__2025-08-21T18:02:40.363738+00:00', try_number=1, map_index=-1, hostname='4f1d63789985', context_carrier={}, task=<Task(PythonOperator): validate_data>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2025, 8, 21, 18, 2, 41, 437122, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/etl_ads/runs/manual__2025-08-21T18%3A02%3A40.363738%2B00%3A00/tasks/validate_data?try_number=1')","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.862712Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.866843Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T18:02:44.867291Z","level":"info","event":"Task operator:<Task(PythonOperator): validate_data>","chan":"stdout","logger":"task"}

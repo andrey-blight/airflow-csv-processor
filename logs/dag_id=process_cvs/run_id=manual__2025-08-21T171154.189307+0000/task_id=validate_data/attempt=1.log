@@ -1,0 +1,15 @@
+{"timestamp":"2025-08-21T17:11:55.473327","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-08-21T17:11:55.474378","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/pipeline_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-21T17:11:55.557836Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.563555Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.563854Z","level":"info","event":"Current task name:validate_data","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.565643Z","level":"info","event":"Dag name:process_cvs","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.603983Z","level":"info","event":"errors     req_id  user_id  ...          ts                   type","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.604272Z","level":"info","event":"9     10.0   1009.0  ...  1755784895  duplicate_impressions","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.605376Z","level":"info","event":"10    10.0   1009.0  ...  1755784895  duplicate_impressions","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.605911Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.606133Z","level":"info","event":"[2 rows x 8 columns]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.604752","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-08-21T17:11:55.653394Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.654002Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-08-21T17:11:55.659531Z","level":"info","event":"Task operator:<Task(PythonOperator): validate_data>","chan":"stdout","logger":"task"}
