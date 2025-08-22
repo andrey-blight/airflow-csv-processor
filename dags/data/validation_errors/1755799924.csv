@@ -4,8 +4,10 @@ req_id,user_id,campaign_id,creative_id,ip,ua,ts,type
 ,1005.0,202.0,305.0,192.168.0.2,Mozilla/5.0,1755784895,nulls_impressions
 6.0,,202.0,306.0,192.168.0.3,,1755784895,nulls_impressions
 7.0,1007.0,,307.0,192.168.0.4,Mozilla/5.0,1755784895,nulls_impressions
-8.0,1008.0,203.0,,192.168.0.5,BotUserAgent,1755784895,nulls_impressions
+8.0,1008.0,203.0,,192.168.0.5,Mozilla/5.0,1755784895,nulls_impressions
 ,1005.0,202.0,305.0,192.168.0.2,Mozilla/5.0,1755784895,nulls_clicks
-6.0,,202.0,306.0,192.168.0.3,,1755784895,nulls_clicks
+6.0,,202.0,306.0,192.168.0.3,Mozilla/5.0,1755784895,nulls_clicks
 7.0,1007.0,,307.0,192.168.0.4,Mozilla/5.0,1755784895,nulls_clicks
 8.0,1007.0,203.0,,192.168.0.4,Mozilla/5.0,1755784895,nulls_clicks
+99.0,9999.0,999.0,999.0,10.10.10.10,Mozilla/5.0,1755784895,clicks_without_req_id_in_impressions
+4.0,1004.0,201.0,304.0,172.16.0.2,Firefox/89.0,1755784894,clicks_before_impression
